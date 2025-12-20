@@ -3,5 +3,9 @@
     "@google-cloud/vision": "^5.3.4",
     "express": "^5.2.1",
     "multer": "^2.0.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+    
   }
 }
